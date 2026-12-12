@@ -1,8 +1,8 @@
 {
   "dataset_id": "vutn-jzwm",
-  "last_ingested_at": "2026-12-11T05:49:32.037015+00:00",
+  "last_ingested_at": "2026-12-12T05:50:07.097783+00:00",
   "methodology": "first seen by scheduled ingestion; revisions ignored",
-  "record_count": 8580,
+  "record_count": 8630,
   "records": {
     "2023-10-07|alabama|influenza": {
       "disease": "Influenza",
@@ -77223,6 +77223,456 @@
       "period_end": "2026-11-28",
       "source_dataset": "vutn-jzwm",
       "value": 3.0
+    },
+    "2026-12-05|alabama|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Alabama",
+      "key": "2026-12-05|alabama|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 4.2
+    },
+    "2026-12-05|alaska|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Alaska",
+      "key": "2026-12-05|alaska|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.7
+    },
+    "2026-12-05|arizona|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Arizona",
+      "key": "2026-12-05|arizona|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.1
+    },
+    "2026-12-05|arkansas|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Arkansas",
+      "key": "2026-12-05|arkansas|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.9
+    },
+    "2026-12-05|california|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "California",
+      "key": "2026-12-05|california|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.4
+    },
+    "2026-12-05|colorado|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Colorado",
+      "key": "2026-12-05|colorado|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.2
+    },
+    "2026-12-05|connecticut|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Connecticut",
+      "key": "2026-12-05|connecticut|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.1
+    },
+    "2026-12-05|delaware|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Delaware",
+      "key": "2026-12-05|delaware|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 4.8
+    },
+    "2026-12-05|district of columbia|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "District of Columbia",
+      "key": "2026-12-05|district of columbia|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 2.7
+    },
+    "2026-12-05|georgia|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Georgia",
+      "key": "2026-12-05|georgia|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 2.7
+    },
+    "2026-12-05|hawaii|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Hawaii",
+      "key": "2026-12-05|hawaii|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 2.7
+    },
+    "2026-12-05|idaho|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Idaho",
+      "key": "2026-12-05|idaho|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 2.5
+    },
+    "2026-12-05|illinois|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Illinois",
+      "key": "2026-12-05|illinois|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 2.1
+    },
+    "2026-12-05|indiana|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Indiana",
+      "key": "2026-12-05|indiana|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.7
+    },
+    "2026-12-05|iowa|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Iowa",
+      "key": "2026-12-05|iowa|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 2.3
+    },
+    "2026-12-05|kansas|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Kansas",
+      "key": "2026-12-05|kansas|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 1.6
+    },
+    "2026-12-05|kentucky|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Kentucky",
+      "key": "2026-12-05|kentucky|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 4.6
+    },
+    "2026-12-05|louisiana|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Louisiana",
+      "key": "2026-12-05|louisiana|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.8
+    },
+    "2026-12-05|maine|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Maine",
+      "key": "2026-12-05|maine|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 2.5
+    },
+    "2026-12-05|maryland|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Maryland",
+      "key": "2026-12-05|maryland|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.2
+    },
+    "2026-12-05|massachusetts|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Massachusetts",
+      "key": "2026-12-05|massachusetts|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.5
+    },
+    "2026-12-05|michigan|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Michigan",
+      "key": "2026-12-05|michigan|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.1
+    },
+    "2026-12-05|minnesota|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Minnesota",
+      "key": "2026-12-05|minnesota|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 2.0
+    },
+    "2026-12-05|mississippi|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Mississippi",
+      "key": "2026-12-05|mississippi|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 5.0
+    },
+    "2026-12-05|missouri|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Missouri",
+      "key": "2026-12-05|missouri|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 2.1
+    },
+    "2026-12-05|montana|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Montana",
+      "key": "2026-12-05|montana|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.2
+    },
+    "2026-12-05|nebraska|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Nebraska",
+      "key": "2026-12-05|nebraska|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 2.3
+    },
+    "2026-12-05|nevada|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Nevada",
+      "key": "2026-12-05|nevada|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 2.9
+    },
+    "2026-12-05|new hampshire|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "New Hampshire",
+      "key": "2026-12-05|new hampshire|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.1
+    },
+    "2026-12-05|new jersey|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "New Jersey",
+      "key": "2026-12-05|new jersey|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.5
+    },
+    "2026-12-05|new mexico|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "New Mexico",
+      "key": "2026-12-05|new mexico|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 4.6
+    },
+    "2026-12-05|new york|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "New York",
+      "key": "2026-12-05|new york|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 2.9
+    },
+    "2026-12-05|north carolina|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "North Carolina",
+      "key": "2026-12-05|north carolina|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 4.7
+    },
+    "2026-12-05|north dakota|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "North Dakota",
+      "key": "2026-12-05|north dakota|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 1.8
+    },
+    "2026-12-05|ohio|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Ohio",
+      "key": "2026-12-05|ohio|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.1
+    },
+    "2026-12-05|oklahoma|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Oklahoma",
+      "key": "2026-12-05|oklahoma|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.6
+    },
+    "2026-12-05|oregon|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Oregon",
+      "key": "2026-12-05|oregon|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.2
+    },
+    "2026-12-05|pennsylvania|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Pennsylvania",
+      "key": "2026-12-05|pennsylvania|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 2.7
+    },
+    "2026-12-05|rhode island|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Rhode Island",
+      "key": "2026-12-05|rhode island|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 2.7
+    },
+    "2026-12-05|south dakota|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "South Dakota",
+      "key": "2026-12-05|south dakota|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 1.7
+    },
+    "2026-12-05|tennessee|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Tennessee",
+      "key": "2026-12-05|tennessee|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 4.1
+    },
+    "2026-12-05|texas|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Texas",
+      "key": "2026-12-05|texas|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 5.1
+    },
+    "2026-12-05|united states|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "United States",
+      "key": "2026-12-05|united states|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.4
+    },
+    "2026-12-05|utah|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Utah",
+      "key": "2026-12-05|utah|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 4.0
+    },
+    "2026-12-05|vermont|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Vermont",
+      "key": "2026-12-05|vermont|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 1.6
+    },
+    "2026-12-05|virginia|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Virginia",
+      "key": "2026-12-05|virginia|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 4.1
+    },
+    "2026-12-05|washington|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Washington",
+      "key": "2026-12-05|washington|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.5
+    },
+    "2026-12-05|west virginia|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "West Virginia",
+      "key": "2026-12-05|west virginia|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 1.7
+    },
+    "2026-12-05|wisconsin|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Wisconsin",
+      "key": "2026-12-05|wisconsin|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 1.4
+    },
+    "2026-12-05|wyoming|influenza": {
+      "disease": "Influenza",
+      "first_seen_at": "2026-12-12T05:50:07.097783+00:00",
+      "geography": "Wyoming",
+      "key": "2026-12-05|wyoming|influenza",
+      "period_end": "2026-12-05",
+      "source_dataset": "vutn-jzwm",
+      "value": 3.9
     }
   }
 }
