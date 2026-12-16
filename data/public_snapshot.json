@@ -1,10 +1,10 @@
 {
   "bls_latest": {
     "Healthcare Services PPI": {
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "series_id": "WPUSIHCARE3",
-      "value": 138.493,
-      "yoy_pct": 3.0806674903612663
+      "value": 137.906,
+      "yoy_pct": 2.4858614308752136
     },
     "Medical CPI": {
       "date": "2025-12-01",
@@ -39,7 +39,7 @@
     }
   },
   "errors": [],
-  "generated_at": "2026-12-15T10:01:43.288113+00:00",
+  "generated_at": "2026-12-16T05:54:32.148313+00:00",
   "medusdi": {
     "note": "MEDUSDi spot requires an explicit token/pool address; Medical CPI is the live fair-value reference input only.",
     "reference_series": "CUUR0000SAM",
@@ -47,7 +47,7 @@
     "spot_status": "not_connected"
   },
   "oriel_event_marks": {
-    "generated_at": "2026-12-15T10:01:46.091558+00:00",
+    "generated_at": "2026-12-16T05:54:33.451191+00:00",
     "live_mark_count": 4,
     "mark_count": 6,
     "methodology_version": "OER-HC-1.0.0",
