@@ -21,10 +21,10 @@
   },
   "cdc": {
     "dataset_id": "vutn-jzwm",
-    "latest_period": "2026-12-05",
-    "ledger_records": 8630,
-    "new_first_prints": 0,
-    "rows_fetched": 8632,
+    "latest_period": "2026-12-12",
+    "ledger_records": 8680,
+    "new_first_prints": 50,
+    "rows_fetched": 8684,
     "sample_keys": [
       "geography",
       "pathogen",
@@ -39,7 +39,7 @@
     }
   },
   "errors": [],
-  "generated_at": "2026-12-17T17:54:20.615569+00:00",
+  "generated_at": "2026-12-18T17:41:06.751113+00:00",
   "medusdi": {
     "note": "MEDUSDi spot requires an explicit token/pool address; Medical CPI is the live fair-value reference input only.",
     "reference_series": "CUUR0000SAM",
@@ -47,7 +47,7 @@
     "spot_status": "not_connected"
   },
   "oriel_event_marks": {
-    "generated_at": "2026-12-17T17:54:21.830061+00:00",
+    "generated_at": "2026-12-18T17:41:08.872995+00:00",
     "live_mark_count": 4,
     "mark_count": 6,
     "methodology_version": "OER-HC-1.0.0",
